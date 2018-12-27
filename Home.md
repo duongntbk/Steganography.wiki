@@ -1,3 +1,11 @@
+# Index
+* [Usage](https://github.com/duongntbk/Steganography/wiki#usage)
+  * [Initialize](https://github.com/duongntbk/Steganography/wiki#initialize)
+  * [Hide data into picture](https://github.com/duongntbk/Steganography/wiki#hide-data-into-picture)
+  * [Retrieve data from picture](https://github.com/duongntbk/Steganography/wiki#retrieve-data-from-picture)
+* [Demo application](https://github.com/duongntbk/Steganography/wiki#demo-application)
+* [Further reading](https://github.com/duongntbk/Steganography/wiki#further-reading)
+
 # Usage
 
 ## Initialize
